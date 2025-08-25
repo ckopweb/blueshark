@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BlueShark</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">BlueShark</div>
+    <div class="auth-buttons">
+      <a href="#" class="login-btn" id="openLogin">Login</a>
+      <a href="#" class="logout-btn" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE 1: HOME ========== -->
+  <main class="home" id="homePage">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Welcome to BlueShark</h1>
+        <p>Very fast, secure, effective<br />and efficient.</p>
+        <!-- Toggles between Get Started (logged out) and Start (logged in) -->
+        <button class="btn" id="openSignup">Get Started</button>
+      </div>
+    </section>
+
+    <!-- Why to Choose Section -->
+    <section class="why">
+      <h2>Why to Choose BlueShark</h2>
+      <div class="why-container">
+        <div class="why-box">
+          <h3>1. Blazing Speed</h3>
+          <p>BlueShark is built for lightning-fast performance. Every click, every action happens instantly — no waiting, just results.</p>
+        </div>
+        <div class="why-box">
+          <h3>2. Rock-Solid Security</h3>
+          <p>Your safety is our top priority. With advanced encryption, secure servers, and constant monitoring, BlueShark keeps your data protected.</p>
+        </div>
+        <div class="why-box">
+          <h3>3. Smart & Efficient</h3>
+          <p>BlueShark isn’t just powerful, it’s intelligent. Designed to save your time and resources, it delivers maximum output with minimum effort.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (requested text) -->
+    <footer class="site-footer">
+      made by chalukya khaire
+    </footer>
+  </main>
+
+  <!-- ========== INITIALIZING MODAL ========== -->
+  <div class="init-popup" id="initPopup" aria-hidden="true">
+    <div class="init-box" role="dialog" aria-labelledby="initTitle">
+      <h2 id="initTitle">Initializing…</h2>
+      <div class="loader"></div>
+      <p class="init-note">Preparing your workspace</p>
+    </div>
+  </div>
+
+  <!-- ========== PAGE 2: CHAT ========== -->
+  <main class="chat-page" id="chatPage" style="display:none;">
+    <header class="chat-header">
+      <button class="back-btn" id="backToHome" aria-label="Back to Home">← Back</button>
+      <div class="chat-title">BlueShark • AI Console</div>
+      <div class="chat-status"><span class="dot"></span> online</div>
+    </header>
+
+    <section class="chat-body" id="chatBody">
+      <div class="msg bot">
+        <div class="bubble">
+          <strong>BlueShark Assistant</strong><br/>
+          Welcome! You’re all set. Ask me anything, or paste a task to get started.
+        </div>
+        <div class="time">just now</div>
+      </div>
+    </section>
+
+    <footer class="chat-inputbar">
+      <input type="text" id="chatInput" placeholder="Type your message…" />
+      <button class="send-btn" id="sendBtn">Send</button>
+    </footer>
+  </main>
+
+  <!-- Login Popup -->
+  <div class="login-popup" id="loginPopup" aria-hidden="true">
+    <div class="login-box" role="dialog" aria-labelledby="loginTitle">
+      <span class="close" id="closeLogin" aria-label="Close">&times;</span>
+      <h2 id="loginTitle">Login to BlueShark</h2>
+      <form id="loginForm" autocomplete="off">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <p id="errorMsg"></p>
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div class="signup-popup" id="signupPopup" aria-hidden="true">
+    <div class="signup-box" role="dialog" aria-labelledby="signupTitle">
+      <span class="close" id="closeSignup" aria-label="Close">&times;</span>
+      <h2 id="signupTitle">Create an Account</h2>
+      <form id="signupForm" autocomplete="off">
+        <input type="text" id="newUsername" placeholder="Create Username" required />
+        <input type="password" id="newPassword" placeholder="Create Password" required />
+        <p id="signupMsg"></p>
+        <button type="submit" class="btn">Create</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Linked JS -->
+  <script src="script.js"></script>
+</body>
+</html>
